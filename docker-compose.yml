@@ -2,7 +2,7 @@ version: "3.8"
 services:
   mysql-db:
     image: mysql:8.0
-    container_name: mysql-dock-container
+    container_name: mysql-docker-container
     environment:
       MYSQL_ROOT_PASSWORD: root
       MYSQL_DATABASE: dockerdeploy
@@ -15,7 +15,7 @@ services:
     build:
       context: .
       dockerfile: Dockerfile
-    container_name: spring-container
+    container_name: docker-spring-container
     ports:
       - "8901:8080"
     depends_on:
